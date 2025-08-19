@@ -1,0 +1,72 @@
+<svg version="1.0" id="Camada_18" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 1630 1080" style="enable-background:new 0 0 1630 1080;" xml:space="preserve">
+<style type="text/css">
+    
+	.circleDocs{fill:#FFFFFF;background-color:#FFFFFF;}
+	.TextDocs{fill:#FF5500; font-family: "Montserrat", Sans-serif; font-size:23px;}
+	circle{
+       -webkit-filter: drop-shadow( 5px 5px 5px rgba(0, 0, 0, 0.2));
+        filter: drop-shadow( 5px 5px 5px rgba(0, 0, 0, 0.2));
+        fill:#FFFFFF;
+        background-color:#FFFFFF;
+    }
+    circle, text{
+        cursor: pointer;
+    }
+    .box-text{
+        position:fixed;
+        width: 350px;
+        min-height: 20px;
+        padding: 10px;
+        z-index: 99;
+        background-color: #FFF;
+        border: 3px solid #eeeeee;
+        border-radius: 10px;
+        box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+        top:0;
+        left: 0;
+        display: none;
+    }
+    #fixo{
+        position: fixed;
+        bottom: 40px;
+        right: 0;
+        width: 300px;
+        height: 200px;
+        background-color: red;
+        display: none;
+    }
+    
+</style>
+<g id="cte">
+	<circle class="circleDocs" cx="674.4" cy="708.5" r="47"></circle>
+	<text transform="matrix(1 0 0 1 647.6572 715.0661)" class="st1 st2 st3 TextDocs">CT-e</text>
+</g>
+<g id="mdfe">
+	<circle class="circleDocs" cx="955.6" cy="708.5" r="47"></circle>
+	<text transform="matrix(1 0 0 1 916.7798 715.0646)" class="st1 st2 st3 TextDocs">MDF-e</text>
+</g>
+<g id="nf3e">
+	<circle class="circleDocs" cx="865.5" cy="753.5" r="47"></circle>
+	<text transform="matrix(1 0 0 1 831.0181 760.1019)" class="st1 st2 st3 TextDocs">NF3-e</text>
+</g>
+<g id="doce">
+	<circle class="circleDocs" cx="764.5" cy="753.5" r="47"></circle>
+	<text transform="matrix(1 0 0 1 725.8419 760.103)" class="st1 st2 st3 TextDocs">DOC-e</text>
+</g>
+<g id="mde">
+	<circle class="circleDocs" cx="1029.6" cy="632.4" r="47"></circle>
+	<text transform="matrix(1 0 0 1 998.0436 639.0103)" class="st1 st2 st3 TextDocs">MD-e</text>
+</g>
+<g id="nfe">
+	<circle class="circleDocs" cx="600.4" cy="632.4" r="47"></circle>
+	<text transform="matrix(1 0 0 1 572.5219 639.0104)" class="st1 st2 st3 TextDocs">NF-e</text>
+</g>
+<g id="nfse">
+	<circle class="circleDocs" cx="561.3" cy="538.4" r="47"></circle>
+	<text transform="matrix(1 0 0 1 526.2829 544.9461)" class="st1 st2 st3 TextDocs">NFS-e</text>
+</g>
+<g id="cteos">
+	<circle class="circleDocs" cx="1068.7" cy="538.4" r="47"></circle>
+	<text transform="matrix(1 0 0 1 1025.2025 544.9461)" class="st1 st2 st3 TextDocs">CTe-OS</text>
+</g>
+</svg>

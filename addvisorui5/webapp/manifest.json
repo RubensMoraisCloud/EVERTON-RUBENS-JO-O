@@ -1,0 +1,33 @@
+{
+  "_version": "1.54.0",
+  "sap.app": {
+    "id": "myui5app",
+    "type": "application",
+    "title": "Advisor UI5",
+    "i18n": "i18n/i18n.properties"
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": { "desktop": true, "tablet": true, "phone": true }
+  },
+  "sap.ui5": {
+    "rootView": { "viewName": "myui5app.view.App", "type": "XML", "async": true },
+    "dependencies": {
+      "minUI5Version": "1.120.0",
+      "libs": { "sap.ui.core": {}, "sap.m": {}, "sap.f": {} }
+    },
+    "contentDensities": { "compact": true, "cozy": true },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewPath": "myui5app.view",
+        "viewType": "XML",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "async": true
+      },
+      "routes": [{ "name": "home", "pattern": "", "target": "home" }],
+      "targets": { "home": { "viewName": "View1" } }
+    }
+  }
+}

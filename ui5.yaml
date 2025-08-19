@@ -1,0 +1,8 @@
+﻿specVersion: "3.0"
+type: application
+metadata:
+  name: myui5app
+resources:
+  configuration:
+    paths:
+      webapp: webapp

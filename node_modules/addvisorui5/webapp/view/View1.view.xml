@@ -1,0 +1,150 @@
+<mvc:View
+  controllerName="myui5app.controller.View1"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:f="sap.f"
+  xmlns:core="sap.ui.core"
+  xmlns:cards="sap.f.cards">
+
+
+  <Page id="home" enableScrolling="true">
+
+    <!-- Header -->
+    <customHeader>
+      <OverflowToolbar class="appHeader">
+        <HBox alignItems="Center">
+          <Image src="img/addvisor_logo20.png" densityAware="false" class="headerLogo"/>
+        </HBox>
+
+        <ToolbarSpacer/>
+
+        <HBox alignItems="Center" class="navBox">
+          <MenuButton text="Soluções" type="Transparent">
+            <menu>
+              <Menu>
+                <items>
+                  <MenuItem text="Pequenas Empresas" key="nfse" press=".onMenuItemPress"/>
+                  <MenuItem text="Grandes e Médias Empresas" key="cte" press=".onMenuItemPress"/>
+                </items>
+              </Menu>
+            </menu>
+          </MenuButton>
+
+          <Button text="Serviços" type="Transparent" press=".onTopNav"/>
+          <Button text="Sobre Nós" type="Transparent" press=".onTopNav"/>
+          <Button text="Blog" type="Transparent" press=".onTopNav"/>
+
+          <ToolbarSeparator/>
+        </HBox>
+      </OverflowToolbar>
+    </customHeader>
+
+    <!-- Conteúdo -->
+   <content>
+      <!-- Banner / Hero -->
+      <Panel class="heroPanel" backgroundDesign="Transparent">
+        <VBox class="heroBox">
+
+          <!-- Logos no topo do banner -->
+          <HBox class="heroBrands" justifyContent="SpaceBetween" alignItems="Center" wrap="Wrap">
+            <Image src="img/brand-best-run-sap.png" class="brandLogo" densityAware="false"/>
+            <Image src="img/brand-sap-certified.png" class="brandLogo" densityAware="false"/>
+            <Image src="img/brand-virtualforge.png" class="brandLogo brandVF" densityAware="false"/>
+          </HBox>
+
+          <!-- Texto do banner -->
+         
+            <HBox>
+              <VBox width="55%">
+                <Text text="Sua operação fiscal exige mais que automação." class="heroTitle"/>
+
+                <HBox class="heroLine" alignItems="End">
+                  <Text text="Exige autoridade" class="heroEmphasis"/>
+                  <Text text="." class="heroDot"/>
+                </HBox>
+
+                <!-- Parágrafo -->
+                <FormattedText
+                  class="heroLead"
+                  htmlText="O &lt;em&gt;AddTax&lt;/em&gt; é a plataforma de automação e orquestração de processos empresariais que as maiores empresas da América Latina confiam."/>
+
+                <!-- Bullets (AQUI ESTÁ A MUDANÇA: showSeparators) -->
+                <List inset="false" showSeparators="None" class="heroList">
+                  <CustomListItem>
+                    <FormattedText class="heroBullet"
+                      htmlText="Excelência em integração nativa com SAP (ECC e S/4HANA), e via API com outros ERPs."/>
+                  </CustomListItem>
+                  <CustomListItem>
+                    <FormattedText class="heroBullet"
+                      htmlText="Pioneirismo na automação de NFS-e no Brasil, com +5 mil municípios parametrizados."/>
+                  </CustomListItem>
+                  <CustomListItem>
+                    <FormattedText class="heroBullet" sanitizeContent="false"
+                      htmlText="Referência nos fluxos &lt;span class='pill pillBlue'&gt;Inbound&lt;/span&gt; e &lt;span class='pill pillOrange'&gt;Outbound&lt;/span&gt; de documentos fiscais e não fiscais em +20 países – desde 2004."/>
+                  </CustomListItem>
+                </List>
+
+                <Button text="FALE COM NOSSOS ESPECIALISTAS" type="Emphasized" class="heroCta" press=".onContactPress"/>
+              </VBox>
+            </HBox>
+        </VBox>
+      </Panel>
+
+      <!-- ===== Faixa branca com título + 3 ícones ===== -->
+      <Panel class="introKicker" backgroundDesign="Transparent">
+        <VBox class="introBox">
+          <Text text="Independentemente do tamanho do seu negócio," class="kickerTitle"/>
+          <Text text="transformamos sua gestão financeira e fiscal" class="kickerTitle"/>
+
+          <HBox class="audiencesGrid" wrap="Wrap" justifyContent="Center">
+            <!-- Pequenas Empresas -->
+             
+              <VBox class="audCard" alignItems="Center">
+                <core:Icon src="sap-icon://retail-store"
+                          size="2.6rem" color="#ff6a21" tooltip="Pequenas empresas"/>
+                <Text text="PEQUENAS EMPRESAS" class="audLabel"/>
+              </VBox>
+
+              <!-- Médias empresas -->
+              <VBox class="audCard" alignItems="Center">
+                <core:Icon src="sap-icon://building"
+                          size="2.6rem" color="#ff6a21" tooltip="Médias empresas"/>
+                <Text text="MÉDIAS EMPRESAS" class="audLabel"/>
+              </VBox>
+
+              <!-- Grandes empresas -->
+              <VBox class="audCard" alignItems="Center">
+                <core:Icon src="sap-icon://factory"
+                          size="2.6rem" color="#ff6a21" tooltip="Grandes empresas"/>
+                <Text text="GRANDES EMPRESAS" class="audLabel"/>
+              </VBox>
+
+          </HBox>
+        </VBox>
+      </Panel>
+  
+   <!-- ===== TÍTULO ISOLADO (só texto) ===== -->
+<Panel class="onlyTitleSection" backgroundDesign="Transparent">
+  <VBox class="onlyTitleBox" alignItems="Center" renderType="Bare">
+    <Text text="O processo Inbound e Outbound mais" class="onlyTitle"/>
+    <Text text="completo e robusto para seus documentos que trará" class="onlyTitle"/>
+    <Text text="mais eficiência e produtividade ao seu negócio" class="onlyTitle onlyTitle-last"/>
+  </VBox>
+</Panel>
+
+
+      <!-- ===== Processo Inbound / Outbound —==== -->
+      
+
+ 
+
+
+
+
+
+
+      
+    </content>
+ </Page>
+</mvc:View>
+

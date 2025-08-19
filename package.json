@@ -1,0 +1,31 @@
+{
+    "name": "myui5app.myui5project",
+    "scripts": {
+        "build": "ui5 build --all",
+        "build:workspaces": "npm run build --workspaces --if-present",
+        "deploy": "cf deploy mta_archives/myui5app.myui5project.mtar --retries 0",
+        "lint": "npm run lint --workspaces --if-present",
+        "ui5lint": "npm run ui5lint --workspaces --if-present",
+        "start:addvisorui5": "npm start --workspace addvisorui5",
+        "start": "ui5 serve -o index.html"
+    },
+    "dependencies": {
+        "git": "^0.1.5",
+        "mbt": "^1"
+    },
+    "workspaces": [
+        "addvisorui5"
+    ],
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "devDependencies": {
+        "@ui5/cli": "^4.0.23",
+        "mocha": "^10.8.2"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "private": "true"
+}

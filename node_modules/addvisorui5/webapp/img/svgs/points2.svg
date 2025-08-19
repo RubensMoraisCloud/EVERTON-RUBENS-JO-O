@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for data flow -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6600" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FF6600" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FF6600" stop-opacity="0" />
+    </linearGradient>
+    
+    <!-- Filter for glow effect -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- CSS Animations embedded in SVG -->
+    <style>
+      <![CDATA[
+        .pulse-center {
+          animation: pulse-center 3s ease-in-out infinite;
+          transform-origin: center;
+        }
+        
+        .fade-in-up {
+          animation: fade-in-up 0.8s ease-out forwards;
+          opacity: 0;
+        }
+        
+        .draw-line {
+          stroke-dasharray: 200;
+          stroke-dashoffset: 200;
+          animation: draw-line 0.8s ease-out forwards;
+        }
+        
+        .solution-box:hover {
+          transform: scale(1.05);
+          transition: transform 0.3s ease;
+        }
+        
+        .solution-box:hover rect {
+          fill: #FF7A1A;
+        }
+        
+        @keyframes pulse-center {
+          0%, 100% { transform: scale(1); }
+          50% { transform: scale(1.02); }
+        }
+        
+        @keyframes fade-in-up {
+          0% {
+            opacity: 0;
+            transform: translateY(20px);
+          }
+          100% {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+        
+        @keyframes draw-line {
+          0% {
+            stroke-dashoffset: 200;
+          }
+          100% {
+            stroke-dashoffset: 0;
+          }
+        }
+        
+        /* Animation delays */
+        .delay-0 { animation-delay: 0.3s; }
+        .delay-1 { animation-delay: 1s; }
+        .delay-2 { animation-delay: 1.5s; }
+        .delay-3 { animation-delay: 2s; }
+        .delay-4 { animation-delay: 3s; }
+      ]]>
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#FFFFFF"/>
+  
+  <!-- Title -->
+  <text x="600" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#FF6600">O processo Inbound e Outbound mais</text>
+  <text x="600" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#FF6600">completo e robusto para seus documentos que trará</text>
+  <text x="600" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#FF6600">mais eficiência e produtividade ao seu negócio</text>
+
+  <!-- Connection Lines Group -->
+  <g class="fade-in-up delay-1">
+    <!-- Lines from center to outer solutions -->
+    <path d="M 600 400 L 495 230" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+    <path d="M 600 400 L 570 230" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+    <path d="M 600 400 L 710 230" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+    <path d="M 600 400 L 835 230" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+    <path d="M 600 400 L 970 230" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+    
+    <path d="M 600 400 L 295 570" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+    <path d="M 600 400 L 468 620" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+    <path d="M 600 400 L 692 730" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+    <path d="M 600 400 L 775 620" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+    <path d="M 600 400 L 1005 570" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+    <path d="M 600 400 L 1050 570" stroke="#E0E0E0" stroke-width="1" fill="none" class="draw-line"/>
+  </g>
+
+  <!-- Animated Data Flow Dots -->
+  <g class="fade-in-up delay-1">
+    <!-- Flow dot 1 -->
+    <circle r="3" fill="#FF6600">
+      <animateMotion dur="4s" repeatCount="indefinite" begin="2s">
+        <mpath href="#path1"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+    
+    <!-- More flow dots for different paths -->
+    <circle r="3" fill="#FF6600">
+      <animateMotion dur="5s" repeatCount="indefinite" begin="2.5s">
+        <mpath href="#path2"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" dur="5s" repeatCount="indefinite" begin="2.5s"/>
+    </circle>
+    
+    <!-- Additional flow dots... -->
+    <circle r="3" fill="#FF6600">
+      <animateMotion dur="4.5s" repeatCount="indefinite" begin="3s">
+        <mpath href="#path3"/>
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" dur="4.5s" repeatCount="indefinite" begin="3s"/>
+    </circle>
+  </g>
+
+  <!-- Hidden paths for animation -->
+  <defs>
+    <path id="path1" d="M 600 400 L 495 230"/>
+    <path id="path2" d="M 600 400 L 570 230"/>
+    <path id="path3" d="M 600 400 L 295 570"/>
+  </defs>
+
+  <!-- Central Circle -->
+  <g class="fade-in-up delay-0">
+    <circle cx="600" cy="400" r="80" fill="white" stroke="#E0E0E0" stroke-width="2" class="pulse-center"/>
+    
+    <!-- Center Text -->
+    <text x="562" y="378" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#333333">A</text>
+    <text x="575" y="378" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FF6600">DD</text>
+    <text x="603" y="378" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#333333">VISOR</text>
+    <text x="600" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#999999">SOLUTIONS</text>
+    
+    <text x="600" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">SMART</text>
+    <circle cx="642" cy="411" r="2" fill="#00AAFF"/>
+    <text x="650" y="415" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">OCX</text>
+    
+    <text x="562" y="432" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#333333">A</text>
+    <text x="575" y="432" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FF6600">DD</text>
+    <text x="600" y="432" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#333333">Tax</text>
+  </g>
+
+  <!-- Inner Ring Nodes -->
+  <g class="fade-in-up delay-2">
+    <!-- NFS-e -->
+    <circle cx="600" cy="240" r="25" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <text x="600" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="500" fill="#FF6600">NFS-e</text>
+    
+    <!-- NF-e -->
+    <circle cx="515" cy="280" r="25" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <text x="515" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="500" fill="#FF6600">NF-e</text>
+    
+    <!-- CT-e -->
+    <circle cx="615" cy="520" r="25" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <text x="615" y="515" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="500" fill="#FF6600">CT-e</text>
+    
+    <!-- DOC-e -->
+    <circle cx="585" cy="520" r="25" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <text x="585" y="515" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="500" fill="#FF6600">DOC-e</text>
+    
+    <!-- NF3-e -->
+    <circle cx="645" cy="520" r="25" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <text x="645" y="515" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="500" fill="#FF6600">NF3-e</text>
+    
+    <!-- MDF-e -->
+    <circle cx="705" cy="480" r="25" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <text x="705" y="475" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="500" fill="#FF6600">MDF-e</text>
+    
+    <!-- MD-e -->
+    <circle cx="745" y="380" r="25" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <text x="745" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="500" fill="#FF6600">MD-e</text>
+    
+    <!-- CTe-OS -->
+    <circle cx="745" y="320" r="25" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <text x="745" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="500" fill="#FF6600">CTe-OS</text>
+  </g>
+
+  <!-- Outer Ring Solutions -->
+  <g class="fade-in-up delay-3">
+    <!-- ERPs e Plataformas -->
+    <g class="solution-box">
+      <rect x="445" y="200" width="100" height="50" rx="8" fill="#FF6600"/>
+      <text x="495" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="500" fill="white">ERPs e</text>
+      <text x="495" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="500" fill="white">Plataformas</text>
+    </g>
+    
+    <!-- Prefeituras -->
+    <g class="solution-box">
+      <rect x="520" y="185" width="100" height="50" rx="8" fill="#FF6600"/>
+      <text x="570" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="500" fill="white">Prefeituras</text>
+    </g>
+    
+    <!-- Sefaz -->
+    <g class="solution-box">
+      <rect x="660" y="205" width="100" height="50" rx="8" fill="#F0F0F0"/>
+      <text x="710" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="500" fill="#666666">Sefaz</text>
+    </g>
+    
+    <!-- OCR -->
+    <g class="solution-box">
+      <rect x="785" y="205" width="100" height="50" rx="8" fill="#FF6600"/>
+      <text x="835" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="500" fill="white">OCR</text>
+    </g>
+    
+    <!-- Portal NFSe Nacional -->
+    <g class="solution-box">
+      <rect x="920" y="205" width="100" height="50" rx="8" fill="#FF6600"/>
+      <text x="970" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="500" fill="white">Portal NFSe</text>
+      <text x="970" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="500" fill="white">Nacional</text>
+    </g>
+    
+    <!-- Inteligência de Dados -->
+    <g class="solution-box">
+      <rect x="230" y="545" width="130" height="70" rx="8" fill="#FF6600"/>
+      <text x="295" y="570" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white">Inteligência de Dados</text>
+      <text x="295" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="white">Suas informações</text>
+      <text x="295" y="598" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="white">organizadas em dashboards</text>
+    </g>
+    
+    <!-- Conferências -->
+    <g class="solution-box">
+      <rect x="403" y="595" width="130" height="70" rx="8" fill="#FF6600"/>
+      <text x="468" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">Conferências</text>
+      <text x="468" y="635" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="white">Medidas preventivas</text>
+      <text x="468" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="white">para evitar erros</text>
+    </g>
+    
+    <!-- Arquitetura -->
+    <g class="solution-box">
+      <rect x="627" y="705" width="130" height="70" rx="8" fill="#FF6600"/>
+      <text x="692" y="730" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">Arquitetura</text>
+      <text x="692" y="745" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="white">Parametrizável e</text>
+    </g>
+    
+    <!-- Integrações -->
+    <g class="solution-box">
+      <rect x="710" y="595" width="130" height="70" rx="8" fill="#FF6600"/>
+      <text x="775" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">Integrações</text>
+      <text x="775" y="635" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="white">Integrações</text>
+    </g>
+    
+    <!-- Automação -->
+    <g class="solution-box">
+      <rect x="940" y="545" width="130" height="70" rx="8" fill="#FF6600"/>
+      <text x="1005" y="570" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">Automação</text>
+      <text x="1005" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="white">RPA - Automação</text>
+      <text x="1005" y="598" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="white">Robótica de Processos</text>
+    </g>
+    
+    <!-- Controle e Compliance -->
+    <g class="solution-box">
+      <rect x="985" y="545" width="150" height="70" rx="8" fill="#FF6600"/>
+      <text x="1060" y="565" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white">Controle e Compliance</text>
+      <text x="1060" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="white">Todos os documentos fiscais</text>
+      <text x="1060" y="593" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="400" fill="white">controlados e organizados</text>
+    </g>
+  </g>
+</svg>
